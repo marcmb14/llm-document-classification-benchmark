@@ -4,6 +4,8 @@ A reproducible, CPU-only benchmark comparing traditional machine learning, zero-
 
 Developed as a Bachelor's Thesis in Computer Engineering (Information Systems) at the Barcelona School of Informatics (FIB), Universitat Politècnica de Catalunya (UPC), in 2026.
 
+**Full thesis:** [Bachelor's Thesis (PDF, in Catalan)](EntregaFinalTFG_MarcMoreyBergas.pdf)
+
 ## Overview
 
 The project investigates whether compact LLMs can achieve competitive classification quality without task-specific training, and whether their flexibility justifies the computational cost of local inference.
