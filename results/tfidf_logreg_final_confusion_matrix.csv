@@ -1,0 +1,6 @@
+,complaint,job_posting,news,policy_or_terms,product_description
+complaint,59,0,0,1,0
+job_posting,0,57,1,2,0
+news,1,0,58,1,0
+policy_or_terms,0,0,1,59,0
+product_description,0,2,0,0,58

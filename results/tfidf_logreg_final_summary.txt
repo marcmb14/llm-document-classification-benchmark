@@ -1,0 +1,65 @@
+FINAL TF-IDF + LOGISTIC REGRESSION
+
+Dataset:
+composite_business_docs_v0_3
+
+Train:
+1400
+
+Validation:
+300
+
+Test:
+300
+
+Selected C:
+0.5
+
+Validation candidates:
+   C  macro_f1  accuracy
+ 0.1  0.976659  0.976667
+ 0.5  0.980023  0.980000
+ 1.0  0.980023  0.980000
+ 2.0  0.980023  0.980000
+ 5.0  0.976690  0.976667
+10.0  0.976690  0.976667
+
+FINAL TEST
+
+Accuracy:
+0.970000
+
+Macro-F1:
+0.970077
+
+Micro-F1:
+0.970000
+
+Balanced accuracy:
+0.970000
+
+Training time:
+0.893994 s
+
+Inference time:
+0.051539 s
+
+Average time/document:
+0.00017180 s
+
+Documents/second:
+5820.8008
+
+CLASSIFICATION REPORT
+
+                     precision    recall  f1-score   support
+
+          complaint     0.9833    0.9833    0.9833        60
+        job_posting     0.9661    0.9500    0.9580        60
+               news     0.9667    0.9667    0.9667        60
+    policy_or_terms     0.9365    0.9833    0.9593        60
+product_description     1.0000    0.9667    0.9831        60
+
+           accuracy                         0.9700       300
+          macro avg     0.9705    0.9700    0.9701       300
+       weighted avg     0.9705    0.9700    0.9701       300

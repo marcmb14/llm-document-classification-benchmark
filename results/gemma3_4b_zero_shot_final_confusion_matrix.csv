@@ -1,0 +1,6 @@
+label_text,complaint,job_posting,news,policy_or_terms,product_description,__invalid__
+complaint,59,0,0,1,0,0
+job_posting,0,47,0,5,8,0
+news,2,0,56,2,0,0
+policy_or_terms,0,0,0,60,0,0
+product_description,0,0,1,0,59,0

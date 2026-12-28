@@ -1,0 +1,2 @@
+model_name,model_family,dataset,accuracy,macro_f1,weighted_f1,total_time_seconds,avg_time_per_sample_seconds,train_size,test_size,random_state
+tfidf_logistic_regression,classical_ml,composite_business_docs_v0_2.csv,0.972,0.9719019607843137,0.9719019607843138,0.1175465999986045,0.000470186399994418,1000,250,42

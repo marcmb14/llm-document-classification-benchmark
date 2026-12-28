@@ -1,0 +1,104 @@
+FINAL ZERO-SHOT GENERATIVE LLM BENCHMARK
+
+Model:
+Qwen/Qwen3-4B-Instruct-2507
+
+Model tag:
+qwen3_4b
+
+Test documents:
+300
+
+Temperature:
+0
+
+Seed:
+42
+
+Max output tokens:
+20
+
+SYSTEM PROMPT
+
+You are a document classification system.
+
+Classify each business document into exactly one of these categories:
+
+complaint: a customer complaint or grievance about a product, service, company, or financial issue.
+
+job_posting: a job advertisement or description of an employment position.
+
+news: a journalistic news article about companies, markets, economics, or business events.
+
+policy_or_terms: terms of service, privacy policy, legal conditions, or similar policy text.
+
+product_description: a commercial description of a product and its characteristics.
+
+Return only the class label.
+
+Valid labels:
+complaint
+job_posting
+news
+policy_or_terms
+product_description
+
+FINAL TEST
+
+Accuracy:
+0.973333
+
+Macro-F1:
+0.973172
+
+Micro-F1:
+0.973333
+
+Balanced accuracy:
+0.973333
+
+Invalid outputs:
+0
+
+EFFICIENCY
+
+Inference time:
+887.338099 s
+
+Average time/document:
+2.957794 s
+
+Median time/document:
+2.901068 s
+
+Documents/second:
+0.338090
+
+CLASSIFICATION REPORT
+
+                     precision    recall  f1-score   support
+
+          complaint     0.9677    1.0000    0.9836        60
+        job_posting     1.0000    0.9333    0.9655        60
+               news     1.0000    0.9333    0.9655        60
+    policy_or_terms     0.9524    1.0000    0.9756        60
+product_description     0.9524    1.0000    0.9756        60
+
+           accuracy                         0.9733       300
+          macro avg     0.9745    0.9733    0.9732       300
+       weighted avg     0.9745    0.9733    0.9732       300
+
+
+PER-SOURCE RESULTS
+
+                                        source_dataset  documents  accuracy  invalid_outputs  mean_time_seconds
+KrossKinetic/SP500-Financial-News-Articles-Time-Series         30  0.966667                0           3.014262
+                             Shopify/product-catalogue         30  1.000000                0           2.988959
+               WillisBack/dataset-financial-user-claim         30  1.000000                0           3.147900
+                                 Yelp/yelp_review_full         30  1.000000                0           2.753715
+                               chenghao/tos_pp_dataset         30  1.000000                0           2.950281
+                      danidanou/Reuters_Financial_News         30  0.900000                0           2.814170
+                   jacob-hugging-face/job-descriptions         30  0.866667                0           2.736542
+                   joelniklaus/online_terms_of_service         30  1.000000                0           2.936518
+  lang-uk/recruitment-dataset-job-descriptions-english         30  1.000000                0           3.100490
+                                       tasksource/esci         30  1.000000                0           3.131330

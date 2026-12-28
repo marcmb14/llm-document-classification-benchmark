@@ -1,0 +1,120 @@
+FINAL 5-SHOT GENERATIVE LLM BENCHMARK
+
+Model:
+microsoft/Phi-4-mini-instruct
+
+Model tag:
+phi4_mini_repeat
+
+Test documents:
+300
+
+Temperature:
+0
+
+Seed:
+42
+
+Max output tokens:
+20
+
+Few-shot protocol:
+5 labelled examples in total, 1 per class
+
+Few-shot examples file:
+data/processed/fewshot_examples_5shot_seed42.csv
+
+Few-shot examples SHA-256:
+0e0f6889e1b94bdbe77e0bf13ccf0f124cc9cdf60020d7a58105db2dc41dd66a
+
+Few-shot examples:
+- complaint | source=Yelp/yelp_review_full
+- job_posting | source=lang-uk/recruitment-dataset-job-descriptions-english
+- news | source=danidanou/Reuters_Financial_News
+- policy_or_terms | source=chenghao/tos_pp_dataset
+- product_description | source=Shopify/product-catalogue
+
+SYSTEM PROMPT
+
+You are a document classification system.
+
+Classify each business document into exactly one of these categories:
+
+complaint: a customer complaint or grievance about a product, service, company, or financial issue.
+
+job_posting: a job advertisement or description of an employment position.
+
+news: a journalistic news article about companies, markets, economics, or business events.
+
+policy_or_terms: terms of service, privacy policy, legal conditions, or similar policy text.
+
+product_description: a commercial description of a product and its characteristics.
+
+Return only the class label.
+
+Valid labels:
+complaint
+job_posting
+news
+policy_or_terms
+product_description
+
+FINAL TEST
+
+Accuracy:
+0.853333
+
+Macro-F1:
+0.855349
+
+Micro-F1:
+0.853333
+
+Balanced accuracy:
+0.853333
+
+Invalid outputs:
+1
+
+EFFICIENCY
+
+Inference time:
+791.567872 s
+
+Average time/document:
+2.638560 s
+
+Median time/document:
+2.523741 s
+
+Documents/second:
+0.378995
+
+CLASSIFICATION REPORT
+
+                     precision    recall  f1-score   support
+
+          complaint     0.9375    1.0000    0.9677        60
+        job_posting     0.8871    0.9167    0.9016        60
+               news     0.6444    0.9667    0.7733        60
+    policy_or_terms     1.0000    0.7333    0.8462        60
+product_description     1.0000    0.6500    0.7879        60
+
+          micro avg     0.8562    0.8533    0.8548       300
+          macro avg     0.8938    0.8533    0.8553       300
+       weighted avg     0.8938    0.8533    0.8553       300
+
+
+PER-SOURCE RESULTS
+
+                                        source_dataset  documents  accuracy  invalid_outputs  mean_time_seconds
+KrossKinetic/SP500-Financial-News-Articles-Time-Series         30  1.000000                0           2.376650
+                             Shopify/product-catalogue         30  0.633333                0           2.883610
+               WillisBack/dataset-financial-user-claim         30  1.000000                0           2.487646
+                                 Yelp/yelp_review_full         30  1.000000                0           2.441223
+                               chenghao/tos_pp_dataset         30  0.766667                0           2.529870
+                      danidanou/Reuters_Financial_News         30  0.933333                0           2.625737
+                   jacob-hugging-face/job-descriptions         30  0.833333                0           2.510001
+                   joelniklaus/online_terms_of_service         30  0.700000                1           2.773586
+  lang-uk/recruitment-dataset-job-descriptions-english         30  1.000000                0           2.827549
+                                       tasksource/esci         30  0.666667                0           2.926774

@@ -1,0 +1,63 @@
+ZERO-SHOT vs 5-SHOT — STATISTICAL ANALYSIS
+================================================================================
+
+Bootstrap resamples: 10000
+Bootstrap seed: 42
+Confidence level: 95%
+
+Qwen3-4B
+------------------------------------------------------------
+Accuracy zero-shot: 0.9733 [0.9533, 0.9900]
+Accuracy 5-shot: 0.9800 [0.9633, 0.9933]
+Delta accuracy: +0.0067 [-0.0100, +0.0233]
+Macro-F1 zero-shot: 0.9732 [0.9531, 0.9899]
+Macro-F1 5-shot: 0.9800 [0.9620, 0.9936]
+Delta Macro-F1: +0.0068 [-0.0095, +0.0238]
+Zero correct / 5 wrong: 2
+Zero wrong / 5 correct: 4
+McNemar exact p: 0.68750000
+McNemar Holm-adjusted p: 1.00000000
+Significant after Holm (alpha=0.05): False
+
+Phi-4-mini
+------------------------------------------------------------
+Accuracy zero-shot: 0.9267 [0.8967, 0.9533]
+Accuracy 5-shot: 0.8533 [0.8133, 0.8933]
+Delta accuracy: -0.0733 [-0.1167, -0.0333]
+Macro-F1 zero-shot: 0.9267 [0.8960, 0.9543]
+Macro-F1 5-shot: 0.8553 [0.8132, 0.8934]
+Delta Macro-F1: -0.0714 [-0.1140, -0.0320]
+Zero correct / 5 wrong: 32
+Zero wrong / 5 correct: 10
+McNemar exact p: 0.00094067
+McNemar Holm-adjusted p: 0.00376270
+Significant after Holm (alpha=0.05): True
+
+Gemma 3 4B
+------------------------------------------------------------
+Accuracy zero-shot: 0.9367 [0.9067, 0.9633]
+Accuracy 5-shot: 0.9600 [0.9367, 0.9800]
+Delta accuracy: +0.0233 [+0.0000, +0.0500]
+Macro-F1 zero-shot: 0.9355 [0.9057, 0.9619]
+Macro-F1 5-shot: 0.9600 [0.9357, 0.9804]
+Delta Macro-F1: +0.0245 [-0.0009, +0.0510]
+Zero correct / 5 wrong: 4
+Zero wrong / 5 correct: 11
+McNemar exact p: 0.11846924
+McNemar Holm-adjusted p: 0.35540771
+Significant after Holm (alpha=0.05): False
+
+Ministral 3 3B
+------------------------------------------------------------
+Accuracy zero-shot: 0.9767 [0.9567, 0.9933]
+Accuracy 5-shot: 0.9767 [0.9600, 0.9933]
+Delta accuracy: +0.0000 [-0.0167, +0.0200]
+Macro-F1 zero-shot: 0.9799 [0.9629, 0.9934]
+Macro-F1 5-shot: 0.9768 [0.9585, 0.9929]
+Delta Macro-F1: -0.0031 [-0.0200, +0.0137]
+Zero correct / 5 wrong: 4
+Zero wrong / 5 correct: 4
+McNemar exact p: 1.00000000
+McNemar Holm-adjusted p: 1.00000000
+Significant after Holm (alpha=0.05): False
+

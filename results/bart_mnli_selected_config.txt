@@ -1,0 +1,38 @@
+BART-LARGE-MNLI SELECTED CONFIGURATION
+
+Model:
+facebook/bart-large-mnli
+
+Selection split:
+validation
+
+Config ID:
+short_business_document
+
+Macro-F1:
+0.842633
+
+Accuracy:
+0.840000
+
+Hypothesis template:
+This business document is {}.
+
+Candidate labels:
+
+complaint:
+a customer complaint
+
+job_posting:
+a job posting
+
+news:
+a business news article
+
+policy_or_terms:
+a policy or terms of service document
+
+product_description:
+a product description
+
+No test documents were used during configuration selection.

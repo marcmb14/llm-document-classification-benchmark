@@ -1,0 +1,6 @@
+,pred_complaint,pred_job_posting,pred_news,pred_policy_or_terms,pred_product_description
+true_complaint,393,1,2,4,0
+true_job_posting,0,394,3,3,0
+true_news,10,2,386,2,0
+true_policy_or_terms,0,1,1,398,0
+true_product_description,3,1,6,1,389

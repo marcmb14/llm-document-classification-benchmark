@@ -1,0 +1,11 @@
+                     precision    recall  f1-score   support
+
+          complaint       1.00      0.96      0.98        80
+        job_posting       1.00      1.00      1.00        80
+               news       0.99      1.00      0.99        80
+    policy_or_terms       0.98      1.00      0.99        80
+product_description       1.00      1.00      1.00        80
+
+           accuracy                           0.99       400
+          macro avg       0.99      0.99      0.99       400
+       weighted avg       0.99      0.99      0.99       400

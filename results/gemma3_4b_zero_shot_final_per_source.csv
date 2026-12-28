@@ -1,0 +1,11 @@
+source_dataset,documents,accuracy,invalid_outputs,mean_time_seconds
+KrossKinetic/SP500-Financial-News-Articles-Time-Series,30,0.9666666666666667,0,4.357371466665063
+Shopify/product-catalogue,30,0.9666666666666667,0,4.380030886667858
+WillisBack/dataset-financial-user-claim,30,0.9666666666666667,0,4.4245340766695636
+Yelp/yelp_review_full,30,1.0,0,4.459069043337755
+chenghao/tos_pp_dataset,30,1.0,0,4.622666356669894
+danidanou/Reuters_Financial_News,30,0.9,0,4.404620896663983
+jacob-hugging-face/job-descriptions,30,0.6666666666666666,0,4.545157163330199
+joelniklaus/online_terms_of_service,30,1.0,0,4.334945560006115
+lang-uk/recruitment-dataset-job-descriptions-english,30,0.9,0,4.339492280007107
+tasksource/esci,30,1.0,0,4.689251059992239
